@@ -8,7 +8,7 @@ The logo is `plugin/.claude-plugin/icon.png`; [icon.svg](./icon.svg) is its sour
 | --- | --- | --- |
 | Claude directory | Developer portal, repository `7s4r/digital-footprint-scanner`, plugin path `plugin`. The repository must be public | To submit |
 | Agensi | Agensi connector, text in [agensi.md](./agensi.md). Review takes 24 to 48 hours | [Submitted](https://agensi.io/skills/digital-footprint-scanner-data-removal-plan) on 2026-12-24, in review |
-| Capafy | Capafy publisher skill, text in [capafy.md](./capafy.md). The account owner signs in with an emailed code or a token, then confirms on the Capafy web pages | Package uploaded on 2026-12-24, final confirmation pending |
+| Capafy | Capafy publisher skill, text in [capafy.md](./capafy.md). The account owner signs in with an emailed code or a token, then confirms on the Capafy web pages | Submitted on 2026-12-24, in review |
 
 ## Search terms
 
