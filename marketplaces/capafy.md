@@ -1,7 +1,8 @@
 # Capafy listing
 
 - **Title**: Digital Footprint Scanner
-- **Mode**: Run Online, free
+- **Agent ID**: 5006380289
+- **Mode**: Download, free. In Run Online, every use is billed to the publisher's own LLM key
 - **Tags** (5 at most): `privacy`, `digital-footprint`, `data-removal`, `osint`, `security`
 - **Icon**: `plugin/.claude-plugin/icon.png`
 
