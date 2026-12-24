@@ -1,0 +1,22 @@
+# Marketplace listings
+
+Every marketplace gets the same skill folder. Build the ZIP with `scripts/package.sh`.
+
+| Marketplace | How to publish | Status |
+| --- | --- | --- |
+| Claude directory | Developer portal, repository `7s4r/digital-footprint-scanner`, plugin path `plugin`. The repository must be public | To submit |
+| Agensi | Agensi connector, text in [agensi.md](./agensi.md). Review takes 24 to 48 hours | To submit |
+| Capafy | Capafy publisher skill, text in [capafy.md](./capafy.md). The account owner signs in with an emailed code | To submit |
+
+## Search terms
+
+Name: **Digital Footprint Scanner**. It is what people type to find this kind of tool. Terms carried by the descriptions: digital footprint, personal data, personal information online, privacy check, data removal, online exposure, OSINT, fake profile, doxxing, Google delisting, GDPR.
+
+"Data breach checker" is left out on purpose: the free scan does not search breach databases.
+
+## Claude directory
+
+- **One-liner**: See what the internet exposes about you, and get a plan to remove it.
+- **Category**: security or productivity.
+- **Data handling**: the plugin has no code and no server. The user may choose to run a scan on data-sentinel.tech, which receives what they type.
+- **Example prompts**: see `plugin/README.md`.
