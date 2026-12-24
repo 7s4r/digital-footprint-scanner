@@ -1,7 +1,7 @@
 {
   "name": "digital-footprint-scanner",
   "displayName": "Digital Footprint Scanner",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "See what the internet exposes about you: start DataSentinel's free scan of your name, email or website, understand the result, and get a removal plan with ready-to-send requests.",
   "author": {
     "name": "VectaLabs",
