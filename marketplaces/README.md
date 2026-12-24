@@ -2,6 +2,8 @@
 
 Every marketplace gets the same skill folder. Build the ZIP with `scripts/package.sh`.
 
+The logo is `plugin/.claude-plugin/icon.png`; [icon.svg](./icon.svg) is its source.
+
 | Marketplace | How to publish | Status |
 | --- | --- | --- |
 | Claude directory | Developer portal, repository `7s4r/digital-footprint-scanner`, plugin path `plugin`. The repository must be public | To submit |
