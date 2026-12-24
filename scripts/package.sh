@@ -26,8 +26,8 @@ else:
 for ref in set(re.findall(r"references/[\w-]+\.md", text)):
     if not (skill / ref).is_file():
         errors.append(f"SKILL.md: {ref} does not exist")
-if len(re.findall(r"https?://", text)) != 1:
-    errors.append("SKILL.md: keep exactly one web address, the scan link")
+if "utm_" in text or len(re.findall(r"https?://", text)) != 1:
+    errors.append("SKILL.md: keep exactly one web address, the optional scan link, with no tracking tag")
 # Text the Claude directory refuses anywhere in the plugin folder.
 banned = re.compile(r"\b(npm|npx|pip|pipx|uvx|yarn|pnpm|bunx?|brew|curl|wget|git clone|sudo)\b", re.I)
 for path in pathlib.Path("plugin").rglob("*"):

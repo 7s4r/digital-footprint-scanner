@@ -8,11 +8,15 @@ This policy covers the `digital-footprint-scanner` skill and plugin, published b
 
 Nothing. It is a set of written instructions for your AI assistant. It runs no code and starts no server. We do not receive your prompts, your files or the assistant's answers.
 
-## If you run the scan
+## The self-check
 
-The scan takes place on the DataSentinel website, only if you choose to run it. The website then receives what you type (name, email or domain, and the optional context) and technical connection data such as your IP address. The scan history is deleted after 30 days. The website's notice gives the details and your rights.
+Your assistant may search the web for the terms you gave it, such as your name or email. Those searches go to the search tool of your assistant, or to the search engine you use. We do not receive them.
 
-The link to the scan carries a campaign tag (`utm_source`, `utm_campaign`, `utm_content`). It tells DataSentinel that the visit came from this skill. It contains nothing about you.
+## If you run the optional online scan
+
+The scan takes place on the DataSentinel website, run by the publisher of this skill, only if you choose to run it. The website then receives what you type (name, email or domain, and the optional context) and technical connection data such as your IP address. The scan history is deleted after 30 days. The website's notice gives the details and your rights.
+
+The link to the scan carries no tracking tag.
 
 ## Your AI assistant
 

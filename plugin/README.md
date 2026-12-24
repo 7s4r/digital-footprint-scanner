@@ -1,15 +1,15 @@
 # Digital Footprint Scanner
 
-A Claude skill that shows what the public internet exposes about you and helps you reduce it. It starts the free [DataSentinel](https://data-sentinel.tech/en) scan of your name, email or website, explains the result in plain words, and builds a removal plan.
+A Claude skill that shows what the public internet exposes about you and helps you reduce it. It guides a check of your name, email or website, explains the findings in plain words, and builds a removal plan.
 
 ## What it does
 
-- Prepares the right scan: which target, and which context to avoid namesakes.
-- Opens or links the free scan page. You pass the anti-robot check yourself.
-- Explains the exposure score and each finding, including what was not checked.
+- Agrees on the target, and the context needed to avoid namesakes.
+- Runs a self-check: public mentions, contact details, usernames, documents, images, social networks, and the security of your own domain. The assistant searches the web itself when it can, or gives you the exact searches.
+- Explains each finding, including what was not checked.
 - Ranks what to do today, this week and later.
 - Drafts removal requests in English, French and Spanish: GDPR and CCPA erasure, fake profiles, lookalike domains.
-- Offers a manual self-check if you prefer not to use the website.
+- Optional: explains a report from the free [DataSentinel](https://data-sentinel.tech/en) online scan, a website run by the publisher of this plugin. The plugin works fully without it.
 
 ## Example prompts
 
@@ -21,12 +21,12 @@ A Claude skill that shows what the public internet exposes about you and helps y
 ## Limits
 
 - For your own data, or a target you are entitled to check. It declines to look up other people.
-- The free scan does not search data-breach databases and is not exhaustive.
-- The full report with every source is a paid DataSentinel product. The plan works without it.
+- The check is not exhaustive, and no removal is guaranteed.
+- DataSentinel also sells paid audits and removal services. Nothing in the plugin requires them.
 
 ## Privacy
 
-The plugin contains instructions only: no code, no server, no analytics of its own. If you run the scan, what you type goes to the DataSentinel website, which keeps the scan history for 30 days. The link to the scan carries a campaign tag that says the visit came from this skill, and nothing about you. See the [privacy policy](https://github.com/7s4r/digital-footprint-scanner/blob/main/PRIVACY.md).
+The plugin contains instructions only: no code, no server, no analytics of its own. During the self-check, your assistant may send your search terms (such as your name or email) to its web search tool. If you choose the optional online scan, what you type goes to the DataSentinel website, which keeps the scan history for 30 days. The link carries no tracking tag. See the [privacy policy](https://github.com/7s4r/digital-footprint-scanner/blob/main/PRIVACY.md).
 
 ## Support
 

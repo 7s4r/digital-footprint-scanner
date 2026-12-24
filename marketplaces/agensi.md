@@ -11,13 +11,13 @@ Listing text must not link to other websites.
 
 **What it does**
 
-- Starts DataSentinel's free scan of your name, email or website
-- Explains your exposure score and each finding in plain words
+- Checks what the public web shows about your name, email or website
+- Explains each finding in plain words, most serious first
 - Ranks what to fix today, this week and later
 - Writes GDPR, CCPA and general removal requests in English, French or Spanish
 - Prepares reports for fake profiles and lookalike domains
-- Runs a manual self-check if you prefer not to use the online scan
+- Tells you what was not checked, so nothing looks safer than it is
 
-**Limits**: For your own data, or a target you are entitled to check. The free scan runs on the DataSentinel website, where you pass an anti-robot check yourself. It does not search data-breach databases and is not exhaustive. No removal is guaranteed.
+**Limits**: For your own data, or a target you are entitled to check. The check covers public pages and is not exhaustive. No removal is guaranteed. An online scan by DataSentinel, the publisher's website, is an optional extra.
 
-**Permissions**: network host `data-sentinel.tech` (scan page, opened by the user or in a browser the user allows).
+**Permissions**: web search for the self-check. Optional: `data-sentinel.tech`, only if the user chooses the online scan.

@@ -14,11 +14,11 @@ The logo is `plugin/.claude-plugin/icon.png`; [icon.svg](./icon.svg) is its sour
 
 Name: **Digital Footprint Scanner**. It is what people type to find this kind of tool. Terms carried by the descriptions: digital footprint, personal data, personal information online, privacy check, data removal, online exposure, OSINT, fake profile, doxxing, Google delisting, GDPR.
 
-"Data breach checker" is left out on purpose: the free scan does not search breach databases.
+"Data breach checker" is left out on purpose: the skill does not search breach databases.
 
 ## Claude directory
 
 - **One-liner**: See what the internet exposes about you, and get a plan to remove it.
 - **Category**: security or productivity.
-- **Data handling**: the plugin has no code and no server. The user may choose to run a scan on data-sentinel.tech, which receives what they type.
+- **Data handling**: the plugin has no code and no server. The assistant may search the web for the user's own name or email. The user may choose the optional scan on data-sentinel.tech, which receives what they type.
 - **Example prompts**: see `plugin/README.md`.

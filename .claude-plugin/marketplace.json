@@ -1,6 +1,6 @@
 {
   "name": "digital-footprint-scanner",
-  "description": "Digital Footprint Scanner: scan your online exposure with DataSentinel and get a removal plan",
+  "description": "Digital Footprint Scanner: check your online exposure and get a removal plan",
   "owner": {
     "name": "VectaLabs",
     "url": "https://vectalabs.io"
@@ -9,7 +9,7 @@
     {
       "name": "digital-footprint-scanner",
       "source": "./plugin",
-      "description": "Start DataSentinel's free scan of your name, email or website, understand the result, and get a removal plan with ready-to-send requests.",
+      "description": "See what the internet exposes about you: a guided check of your name, email or website, the findings in plain words, and a removal plan with ready-to-send requests.",
       "author": {
         "name": "VectaLabs",
         "url": "https://vectalabs.io"
