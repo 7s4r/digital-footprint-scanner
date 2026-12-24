@@ -15,7 +15,7 @@ For your own data, or a target you are entitled to check.
 /plugin install digital-footprint-scanner@digital-footprint-scanner
 ```
 
-**Claude apps**: download the skill ZIP from the [latest release](https://github.com/7s4r/digital-footprint-scanner/releases/latest) and add it in the skill settings.
+**Claude apps**: build the skill ZIP with `./scripts/package.sh` and upload it in the skill settings.
 
 **Other assistants that read `SKILL.md`** (Codex, Cursor, OpenClaw and others): copy the folder `plugin/skills/digital-footprint-scanner` into the assistant's skills folder.
 
